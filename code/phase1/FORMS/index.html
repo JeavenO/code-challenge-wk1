@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Survey Form</title>
+    <link rel="stylesheet" href="sytles.css">
+
+</head>
+<body>
+    <h1>Interactive Survey Form </h1>
+    <form id="surveyForm">
+        <h2>Survey Form</h2>
+    
+    
+
+  <label for="name">Name:</label> <br>
+  <input type="text" id="name" name="Jeaven">  <br> 
+
+  
+  <label for="email">Email:</label> <br>
+  <input type="email" id="email" name="email" > <br> 
+
+  <h2>Satisfaction </h2> <br>
+
+   <label for="satisfaction">How satisfied are you with our service?</label> <br>
+  
+  <select name="Option " id=" satisfaction "> 
+
+
+    <option value="" disabled selected hidden>Select an option...</option>
+    <option value="very_satisfied">Very Satisfied</option>
+    <option value="satisfied">Satisfied</option>
+    <option value="neutral">Neutral</option>
+    <option value="dissatisfied">Dissatisfied</option>
+    <option value="very_dissatisfied">Very Dissatisfied</option>
+  </select> <br>
+
+
+
+<h2>Recommendation</h2> <br>
+
+   <label for="recommendation">Would you recommend us your friend?</label> <br>
+  <input type="radio" id="rYes" name="recommendation" value="yes" />
+  <label for="rYes">YES</label> <br>
+
+  <input type="radio" id="rNo" name="recommendation" value="yes" />
+  <label for="rNo">NO</label> <br>
+
+
+  <h2>Comments</h2>
+  <label for="comments">Additional Comments</label> <br>
+  <textarea name="Additional Comments" id="comments"></textarea>
+
+  <input type="submit" id="submitBtn" value="submit">
+    </form>
+
+    <div id="formFeedback"></div>
+    
+</body>
+</html>
